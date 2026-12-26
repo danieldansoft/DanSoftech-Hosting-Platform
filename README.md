@@ -12,6 +12,9 @@
 
 [Acesse a documentação HTML do laboratório de infraestrutura](https://danieldansoft.github.io/DanSoftech-Hosting-Platform/laboratorio/).
 
+
+[Acesse 
+Projeto real • Documentação técnica publicada](https://github.com/danieldansoft/DanSofTech-Corporate-Mail-Infrastructure ).
 ---
 
 ## 1. Visão Geral
